@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"$(date) 작업 완료!\" >> hook-log.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
